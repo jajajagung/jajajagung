@@ -1,0 +1,23 @@
+# Muhammad Afriza Jein
+
+**Unity programmer & 3D artist** · Jakarta, Indonesia
+
+I study Game Technology at Politeknik Negeri Media Kreatif. I build gameplay systems in C#, design game interfaces and create 3D assets in Blender. I also use AI tools to explore ideas and refine assets before testing them in Unity.
+
+[Portfolio](https://afriza-jein.vercel.app/en/) · [LinkedIn](https://www.linkedin.com/in/muhammad-afriza-jein-b6240b366/) · [itch.io](https://jagung-production.itch.io/)
+
+## Explore the code
+
+**[Relay Run · Unity gameplay showcase](https://github.com/jajajagung/unity-gameplay-showcase)**
+
+Collect three cells, dodge a sentry and reach the exit. The sample separates game rules from the Unity view so movement, combat, inventory, enemy states and mission progress can be tested in plain C#. It was created with AI assistance as a standalone demo.
+
+[Pathfinding in 2D](https://github.com/jajajagung/pathfinding-2d-unity) · [Finite state machine](https://github.com/jajajagung/Finite-State-Machine) · [ScriptableObject states](https://github.com/jajajagung/FSM-ScriptableObject-Modular) · [Q-learning](https://github.com/jajajagung/Q-Learning-Reinforcement)
+
+## Selected games
+
+| [Pilah Sampah](https://scabedo-studio.itch.io/pilah-sampah) | [Si Pitung](https://jagung-production.itch.io/si-pitung) | [Mini Football](https://jagung-production.itch.io/mini-football) |
+|:---|:---|:---|
+| [![Pilah Sampah](https://afriza-jein.vercel.app/media/pilah-hd.png)](https://youtu.be/Z6y4kK5lr_g) | [![Si Pitung](https://afriza-jein.vercel.app/media/pitung-hd.png)](https://youtu.be/dYQZaItXdZg) | [![Mini Football](https://afriza-jein.vercel.app/media/football-hd.png)](https://youtu.be/PfT0BMlK3Bw) |
+| I designed the menus and stage selection, prepared character assets for Unity and animated the studio logo. | I programmed side-scrolling action gameplay in C# for a game inspired by a Betawi folk hero. | I built a mission sequence and a HUD that tracks health, time, coins and score. |
+| [Play](https://scabedo-studio.itch.io/pilah-sampah) · [Trailer](https://youtu.be/Z6y4kK5lr_g) | [Play](https://jagung-production.itch.io/si-pitung) · [Trailer](https://youtu.be/dYQZaItXdZg) | [Play](https://jagung-production.itch.io/mini-football) · [Trailer](https://youtu.be/PfT0BMlK3Bw) |
