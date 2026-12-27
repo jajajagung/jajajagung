@@ -1,18 +1,20 @@
 # Muhammad Afriza Jein
 
-**Unity programmer & 3D artist** · Jakarta, Indonesia
+**Unity Game Programmer · C# · Jakarta, Indonesia**
 
-I study Game Technology at Politeknik Negeri Media Kreatif. I build gameplay systems in C#, design game interfaces and create 3D assets in Blender. I also use AI tools to explore ideas and refine assets before testing them in Unity.
+I study Game Technology at Politeknik Negeri Media Kreatif. I like working on the rules behind a game and the feedback players see on screen. In Mini Football, for example, defeating the last opponent still leaves one job to do: pick up the final coin to unlock the goal.
 
 [Portfolio](https://afriza-jein.vercel.app/en/) · [LinkedIn](https://www.linkedin.com/in/muhammad-afriza-jein-b6240b366/) · [itch.io](https://jagung-production.itch.io/)
 
-## Explore the code
+## Code samples
 
-**[Relay Run · Unity gameplay showcase](https://github.com/jajajagung/unity-gameplay-showcase)**
+**[Relay Run](https://github.com/jajajagung/unity-gameplay-showcase)** is a small, standalone demo built with AI assistance. The [game rules](https://github.com/jajajagung/unity-gameplay-showcase/blob/main/Runtime/Round.cs) run without Unity, so [11 checks](https://github.com/jajajagung/unity-gameplay-showcase/blob/main/Tests/RoundChecks.cs) can test collisions, pickups and win conditions independently of the [Unity HUD](https://github.com/jajajagung/unity-gameplay-showcase/blob/main/Runtime/RelayView.cs).
 
-Collect three cells, dodge a sentry and reach the exit. The sample separates game rules from the Unity view so movement, combat, inventory, enemy states and mission progress can be tested in plain C#. It was created with AI assistance as a standalone demo.
-
-[Pathfinding in 2D](https://github.com/jajajagung/pathfinding-2d-unity) · [Finite state machine](https://github.com/jajajagung/Finite-State-Machine) · [ScriptableObject states](https://github.com/jajajagung/FSM-ScriptableObject-Modular) · [Q-learning](https://github.com/jajajagung/Q-Learning-Reinforcement)
+| Unity coursework | What to look for |
+| --- | --- |
+| [Enemy AI](https://github.com/jajajagung/Finite-State-Machine) → [Modular FSM](https://github.com/jajajagung/FSM-ScriptableObject-Modular) | Compare a single switch statement with separate ScriptableObject states. |
+| [Q-learning](https://github.com/jajajagung/Q-Learning-Reinforcement) | See how rewards influence the choice between patrol, chase and attack. |
+| [Two-point patrol](https://github.com/jajajagung/sistem-waypoint) · [2D NavMesh](https://github.com/jajajagung/pathfinding-2d-unity) | Compare a fixed route with navigation toward a moving target. |
 
 ## Selected games
 
