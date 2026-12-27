@@ -21,3 +21,7 @@ Collect three cells, dodge a sentry and reach the exit. The sample separates gam
 | [![Pilah Sampah](https://afriza-jein.vercel.app/media/pilah-hd.png)](https://youtu.be/Z6y4kK5lr_g) | [![Si Pitung](https://afriza-jein.vercel.app/media/pitung-hd.png)](https://youtu.be/dYQZaItXdZg) | [![Mini Football](https://afriza-jein.vercel.app/media/football-hd.png)](https://youtu.be/PfT0BMlK3Bw) |
 | I designed the menus and stage selection, prepared character assets for Unity and animated the studio logo. | I programmed side-scrolling action gameplay in C# for a game inspired by a Betawi folk hero. | I built a mission sequence and a HUD that tracks health, time, coins and score. |
 | [Play](https://scabedo-studio.itch.io/pilah-sampah) · [Trailer](https://youtu.be/Z6y4kK5lr_g) | [Play](https://jagung-production.itch.io/si-pitung) · [Trailer](https://youtu.be/dYQZaItXdZg) | [Play](https://jagung-production.itch.io/mini-football) · [Trailer](https://youtu.be/PfT0BMlK3Bw) |
+
+## Technical notes
+
+[Pilah Sampah · UI and 3D assets](https://github.com/jajajagung/pilah-sampah-showcase) · [Si Pitung · Melee combat](https://github.com/jajajagung/si-pitung-showcase) · [Mini Football · Mission logic](https://github.com/jajajagung/mini-football-showcase)
