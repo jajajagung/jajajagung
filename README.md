@@ -21,8 +21,12 @@ I study Game Technology at Politeknik Negeri Media Kreatif. I like working on th
 | [Pilah Sampah](https://scabedo-studio.itch.io/pilah-sampah) | [Si Pitung](https://jagung-production.itch.io/si-pitung) | [Mini Football](https://jagung-production.itch.io/mini-football) |
 |:---|:---|:---|
 | [![Pilah Sampah](https://afriza-jein.vercel.app/media/pilah-hd.png)](https://youtu.be/Z6y4kK5lr_g) | [![Si Pitung](https://afriza-jein.vercel.app/media/pitung-hd.png)](https://youtu.be/dYQZaItXdZg) | [![Mini Football](https://afriza-jein.vercel.app/media/football-hd.png)](https://youtu.be/PfT0BMlK3Bw) |
-| I designed the menus and stage selection, prepared character assets for Unity and animated the studio logo. | I programmed side-scrolling action gameplay in C# for a game inspired by a Betawi folk hero. | I built a mission sequence and a HUD that tracks health, time, coins and score. |
+| An educational 3D game where players learn to manage waste by collecting, sorting and processing it, then turning recycled materials into useful items. | A 2D action game inspired by Betawi folklore. Players step into the shoes of Si Pitung to fight criminals, defend the community and discover Betawi culture. | A 3D football game that combines sports and action. Players must defeat opponents, collect coins and score a goal to win. |
 | [Play](https://scabedo-studio.itch.io/pilah-sampah) · [Trailer](https://youtu.be/Z6y4kK5lr_g) | [Play](https://jagung-production.itch.io/si-pitung) · [Trailer](https://youtu.be/dYQZaItXdZg) | [Play](https://jagung-production.itch.io/mini-football) · [Trailer](https://youtu.be/PfT0BMlK3Bw) |
+
+## My contribution and use of AI
+
+I used AI throughout the development of all three games, from planning concepts and designing mechanics to creating assets, designing interfaces, writing code, testing in Unity and publishing on itch.io. I guided the AI according to each game’s goals, reviewed the results and refined anything that felt off during playtesting.
 
 ## Technical notes
 
